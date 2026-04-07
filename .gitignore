@@ -1,0 +1,11 @@
+.env.env
+frontend/.env
+**/__pycache__/
+.DS_Store
+node_modules/
+
+.env
+frontend/.env
+node_modules/
+**/__pycache__/
+.DS_Store
